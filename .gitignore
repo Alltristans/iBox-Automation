@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Chrome profiles (session data)
+bot_profile/
+chrome_profile/
+shopee_profile/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
